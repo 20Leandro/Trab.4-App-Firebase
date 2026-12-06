@@ -9,7 +9,7 @@
 ## Integrantes
 
 - Leandro Aparecido de Oliveira (20Leandro - 20Leandro.oli@gmail.com
-- Felipe (Usuário GitHub - E-mail GitHub)
+- Felipe Teixeira Gonçalves de Oliveira (Texeira454 - felipetgon@outlook.com)
 
 ## Professor
 
