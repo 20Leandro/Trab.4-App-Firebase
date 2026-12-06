@@ -15,10 +15,6 @@
 
 - Will Ricardo dos Santos Machado 
 
-<BR/>
-<i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
-
-
 # Documentação
 
 <a href="docs/README.md"> Documentação </a>
