@@ -1,0 +1,38 @@
+{
+  "projeto": "projetowill-32a0f",
+  "banco": "(default)",
+  "inicio_utc": "2026-12-07T12:03:03.415616Z",
+  "fim_utc": "2026-12-07T12:03:26.296997Z",
+  "status": "completo_no_escopo",
+  "total_documentos": 23,
+  "total_colecoes": 2,
+  "total_usuarios": 16,
+  "documentos_por_colecao": {
+    "jogadores": 14,
+    "partidas": 9
+  },
+  "pais_inexistentes": 0,
+  "etapas": {
+    "firestore": {
+      "status": "ok"
+    },
+    "authentication": {
+      "status": "ok"
+    },
+    "regras": {
+      "status": "ok"
+    },
+    "indices": {
+      "status": "ok"
+    },
+    "sqlite": {
+      "status": "ok"
+    }
+  },
+  "observacoes": [
+    "Leitura sem snapshot global: dados podem mudar durante a coleta.",
+    "Authentication: contas do projeto, sem senhas, hashes ou salts.",
+    "Regras: apenas versao publicada. Indices: apenas compostos.",
+    "Nao inclui Storage, Realtime Database ou configuracao integral do projeto."
+  ]
+}

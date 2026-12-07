@@ -1,0 +1,766 @@
+[
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/4qcXG3iCgoQxX243b7TFucML8x72",
+    "fields": {
+      "foto": {
+        "stringValue": ""
+      },
+      "vitorias": {
+        "integerValue": "1"
+      },
+      "pontos": {
+        "integerValue": "1"
+      },
+      "derrotas": {
+        "integerValue": "1"
+      },
+      "empates": {
+        "integerValue": "2"
+      },
+      "nome": {
+        "stringValue": "Felipe"
+      }
+    },
+    "createTime": "2026-12-06T17:04:52.218020Z",
+    "updateTime": "2026-12-06T17:05:10.634414Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/867vAVAejpSSD0OvUVxKmn66nKE3",
+    "fields": {
+      "nome": {
+        "stringValue": "teste11"
+      },
+      "vitorias": {
+        "integerValue": "0"
+      },
+      "empates": {
+        "integerValue": "0"
+      },
+      "pontos": {
+        "integerValue": "0"
+      },
+      "derrotas": {
+        "integerValue": "0"
+      },
+      "foto": {
+        "stringValue": "https://i.pinimg.com/736x/74/d1/bf/74d1bf1dc15b57993779d1eea641d71a.jpg"
+      }
+    },
+    "createTime": "2026-12-01T23:26:45.715047Z",
+    "updateTime": "2026-12-01T23:26:45.715047Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/CR6uLHlPCMSJOeXiFfBVpI9HU8g1",
+    "fields": {
+      "vitorias": {
+        "integerValue": "2"
+      },
+      "empates": {
+        "integerValue": "1"
+      },
+      "nome": {
+        "stringValue": "teste3"
+      },
+      "pontos": {
+        "integerValue": "7"
+      },
+      "derrotas": {
+        "integerValue": "0"
+      }
+    },
+    "createTime": "2026-12-01T16:06:03.620416Z",
+    "updateTime": "2026-12-01T16:06:06.505833Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/Kdpq5fKLFEaKxFgcW7pO1Cotcy53",
+    "fields": {
+      "nome": {
+        "stringValue": "teste01"
+      },
+      "pontos": {
+        "integerValue": "0"
+      },
+      "derrotas": {
+        "integerValue": "1"
+      },
+      "empates": {
+        "integerValue": "0"
+      },
+      "vitorias": {
+        "integerValue": "0"
+      },
+      "foto": {
+        "stringValue": "https://prod-images.merino.prod.webservices.mozgcp.net/wikimedia_potd/2026-12-06/thumbnail.jpeg"
+      }
+    },
+    "createTime": "2026-12-06T16:01:42.327548Z",
+    "updateTime": "2026-12-06T16:02:35.859211Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/PvpvhKcVZXfsJu2UAuq6CbfduOk1",
+    "fields": {
+      "pontos": {
+        "integerValue": "1"
+      },
+      "nome": {
+        "stringValue": "Felipe Teste"
+      },
+      "derrotas": {
+        "integerValue": "2"
+      },
+      "empates": {
+        "integerValue": "2"
+      },
+      "vitorias": {
+        "integerValue": "1"
+      },
+      "foto": {
+        "stringValue": ""
+      }
+    },
+    "createTime": "2026-12-06T17:29:09.090794Z",
+    "updateTime": "2026-12-06T17:30:07.142288Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/UoNmDjmNpxX5LwHeteEGtAJh9yV2",
+    "fields": {
+      "vitorias": {
+        "integerValue": "0"
+      },
+      "nome": {
+        "stringValue": "teste4"
+      },
+      "empates": {
+        "integerValue": "1"
+      },
+      "derrotas": {
+        "integerValue": "2"
+      },
+      "pontos": {
+        "integerValue": "1"
+      }
+    },
+    "createTime": "2026-12-01T16:06:28.824601Z",
+    "updateTime": "2026-12-01T16:06:39.668004Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/VTab1InwMcOHaAjur5lbTOwJHwy1",
+    "fields": {
+      "nome": {
+        "stringValue": "Felipe"
+      },
+      "derrotas": {
+        "integerValue": "1"
+      },
+      "pontos": {
+        "integerValue": "1"
+      },
+      "vitorias": {
+        "integerValue": "1"
+      },
+      "empates": {
+        "integerValue": "2"
+      },
+      "foto": {
+        "stringValue": ""
+      }
+    },
+    "createTime": "2026-12-06T17:14:36.143506Z",
+    "updateTime": "2026-12-06T17:16:06.684382Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/XL0TJI355gXjRiq89NhyaHBoXbX2",
+    "fields": {
+      "empates": {
+        "integerValue": "20"
+      },
+      "nome": {
+        "stringValue": "teste00"
+      },
+      "vitorias": {
+        "integerValue": "20"
+      },
+      "foto": {
+        "stringValue": "https://ciclovivo.com.br/wp-content/uploads/2022/03/foto-mundo-natural-ciclo-1024x683.jpg"
+      },
+      "derrotas": {
+        "integerValue": "24"
+      },
+      "pontos": {
+        "integerValue": "20"
+      }
+    },
+    "createTime": "2026-12-06T15:59:52.844947Z",
+    "updateTime": "2026-12-06T16:03:18.150386Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+    "fields": {
+      "vitorias": {
+        "integerValue": "27"
+      },
+      "empates": {
+        "integerValue": "23"
+      },
+      "pontos": {
+        "integerValue": "27"
+      },
+      "nome": {
+        "stringValue": "Leandro"
+      },
+      "derrotas": {
+        "integerValue": "20"
+      }
+    },
+    "createTime": "2026-12-06T16:53:49.251208Z",
+    "updateTime": "2026-12-06T17:15:09.791370Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/ZPV77rSOpYeGc82KGWsTlcvrE7Q2",
+    "fields": {
+      "vitorias": {
+        "integerValue": "2"
+      },
+      "empates": {
+        "integerValue": "0"
+      },
+      "nome": {
+        "stringValue": "Felipe"
+      },
+      "pontos": {
+        "integerValue": "2"
+      },
+      "foto": {
+        "stringValue": ""
+      },
+      "derrotas": {
+        "integerValue": "2"
+      }
+    },
+    "createTime": "2026-12-06T17:25:20.554915Z",
+    "updateTime": "2026-12-06T17:27:19.844442Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/hk7JJMq1DhTF9bWZpeqHV2rQdnt2",
+    "fields": {
+      "vitorias": {
+        "integerValue": "5"
+      },
+      "pontos": {
+        "integerValue": "27"
+      },
+      "empates": {
+        "integerValue": "12"
+      },
+      "derrotas": {
+        "integerValue": "9"
+      },
+      "nome": {
+        "stringValue": "TesteMMM1"
+      }
+    },
+    "createTime": "2026-12-01T23:15:11.343398Z",
+    "updateTime": "2026-12-01T23:15:32.036831Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/pURXZmprTwXOmw2alX7qi5t54I52",
+    "fields": {
+      "nome": {
+        "stringValue": "teste6"
+      },
+      "derrotas": {
+        "integerValue": "20"
+      },
+      "vitorias": {
+        "integerValue": "34"
+      },
+      "empates": {
+        "integerValue": "29"
+      },
+      "pontos": {
+        "integerValue": "131"
+      }
+    },
+    "createTime": "2026-12-01T22:20:23.269721Z",
+    "updateTime": "2026-12-01T22:42:20.835625Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/vcCIX6YHsgbEjmp577Iinh7Nc1C3",
+    "fields": {
+      "derrotas": {
+        "integerValue": "5"
+      },
+      "pontos": {
+        "integerValue": "31"
+      },
+      "vitorias": {
+        "integerValue": "7"
+      },
+      "nome": {
+        "stringValue": "teste"
+      },
+      "empates": {
+        "integerValue": "10"
+      }
+    },
+    "createTime": "2026-12-01T16:04:33.798605Z",
+    "updateTime": "2026-12-01T22:23:24.435122Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/jogadores/wqfs3zIbm9Odv1ENEmTiNjknbc02",
+    "fields": {
+      "foto": {
+        "stringValue": "https://www.burgobraseletros.com.br/upload/produto/imagem/b_geladeira-electrolux-multidoor-frost-free-inverter-617l-expert-wi-fi-im9cs-inox-220v-6867-1.jpg"
+      },
+      "derrotas": {
+        "integerValue": "49"
+      },
+      "empates": {
+        "integerValue": "36"
+      },
+      "pontos": {
+        "integerValue": "34"
+      },
+      "nome": {
+        "stringValue": "ordnael"
+      },
+      "vitorias": {
+        "integerValue": "34"
+      }
+    },
+    "createTime": "2026-12-06T16:43:18.970575Z",
+    "updateTime": "2026-12-06T17:15:10.595373Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/1SexQ3t3b8h9VyxAmfQm",
+    "fields": {
+      "convidadoNome": {
+        "stringValue": "ordnael"
+      },
+      "criadoEm": {
+        "integerValue": "1796576693087"
+      },
+      "jogadaConvidado": {
+        "stringValue": "pedra"
+      },
+      "jogadaCriador": {
+        "stringValue": "tesoura"
+      },
+      "vencedor": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "criadorId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "convidadoId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            },
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "vez": {
+        "stringValue": ""
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "criadorNome": {
+        "stringValue": "Leandro"
+      }
+    },
+    "createTime": "2026-12-06T17:04:54.413540Z",
+    "updateTime": "2026-12-06T17:05:31.769505Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/45fspx6Q2xOR8Sa22Rq8",
+    "fields": {
+      "creditados": {
+        "mapValue": {}
+      },
+      "jogadaCriador": {
+        "stringValue": ""
+      },
+      "criadorId": {
+        "stringValue": "867vAVAejpSSD0OvUVxKmn66nKE3"
+      },
+      "vez": {
+        "stringValue": "867vAVAejpSSD0OvUVxKmn66nKE3"
+      },
+      "convidadoNome": {
+        "stringValue": "teste01"
+      },
+      "criadoEm": {
+        "integerValue": "1796571646120"
+      },
+      "jogadaConvidado": {
+        "stringValue": ""
+      },
+      "convidadoId": {
+        "stringValue": "Kdpq5fKLFEaKxFgcW7pO1Cotcy53"
+      },
+      "vencedor": {
+        "stringValue": ""
+      },
+      "criadorNome": {
+        "stringValue": "teste11"
+      },
+      "status": {
+        "stringValue": "jogando"
+      }
+    },
+    "createTime": "2026-12-06T15:40:47.602777Z",
+    "updateTime": "2026-12-06T16:02:43.661600Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/HEJJIDJGHMGIBuqUxtXM",
+    "fields": {
+      "vez": {
+        "stringValue": ""
+      },
+      "vencedor": {
+        "stringValue": "XL0TJI355gXjRiq89NhyaHBoXbX2"
+      },
+      "criadorNome": {
+        "stringValue": "teste01"
+      },
+      "jogadaCriador": {
+        "stringValue": "pedra"
+      },
+      "convidadoNome": {
+        "stringValue": "teste00"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "XL0TJI355gXjRiq89NhyaHBoXbX2": {
+              "booleanValue": true
+            },
+            "Kdpq5fKLFEaKxFgcW7pO1Cotcy53": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "convidadoId": {
+        "stringValue": "XL0TJI355gXjRiq89NhyaHBoXbX2"
+      },
+      "criadoEm": {
+        "integerValue": "1796572926696"
+      },
+      "criadorId": {
+        "stringValue": "Kdpq5fKLFEaKxFgcW7pO1Cotcy53"
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "jogadaConvidado": {
+        "stringValue": "papel"
+      }
+    },
+    "createTime": "2026-12-06T16:02:07.980907Z",
+    "updateTime": "2026-12-06T16:02:35.859211Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/SYg7T9Qvp2DjAFjdsO6T",
+    "fields": {
+      "vencedor": {
+        "stringValue": "empate"
+      },
+      "jogadaConvidado": {
+        "stringValue": "pedra"
+      },
+      "jogadaCriador": {
+        "stringValue": "pedra"
+      },
+      "criadorNome": {
+        "stringValue": "Leandro"
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "convidadoId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "convidadoNome": {
+        "stringValue": "ordnael"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            },
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "criadorId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "criadoEm": {
+        "integerValue": "1796576904602"
+      },
+      "vez": {
+        "stringValue": ""
+      }
+    },
+    "createTime": "2026-12-06T17:08:25.953607Z",
+    "updateTime": "2026-12-06T17:09:04.598648Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/eV9hYKLMZx148BDUJ6by",
+    "fields": {
+      "convidadoNome": {
+        "stringValue": "ordnael"
+      },
+      "criadorId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "criadorNome": {
+        "stringValue": "Leandro"
+      },
+      "jogadaCriador": {
+        "stringValue": "papel"
+      },
+      "convidadoId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "criadoEm": {
+        "integerValue": "1796576328744"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            },
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "jogadaConvidado": {
+        "stringValue": "pedra"
+      },
+      "vez": {
+        "stringValue": ""
+      },
+      "vencedor": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "status": {
+        "stringValue": "finalizada"
+      }
+    },
+    "createTime": "2026-12-06T16:58:50.155151Z",
+    "updateTime": "2026-12-06T16:59:29.565078Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/ku3oLDgQK1PlfLgdznC7",
+    "fields": {
+      "criadorNome": {
+        "stringValue": "Leandro"
+      },
+      "vencedor": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "convidadoId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "criadorId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "criadoEm": {
+        "integerValue": "1796575728878"
+      },
+      "jogadaConvidado": {
+        "stringValue": "pedra"
+      },
+      "convidadoNome": {
+        "stringValue": "ordnael"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            },
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "jogadaCriador": {
+        "stringValue": "tesoura"
+      },
+      "vez": {
+        "stringValue": ""
+      }
+    },
+    "createTime": "2026-12-06T16:48:50.587611Z",
+    "updateTime": "2026-12-06T16:49:35.398560Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/kvAtKcWvUwwdywLE1xnA",
+    "fields": {
+      "criadorId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "criadoEm": {
+        "integerValue": "1796577268329"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            },
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "vez": {
+        "stringValue": ""
+      },
+      "vencedor": {
+        "stringValue": "empate"
+      },
+      "jogadaCriador": {
+        "stringValue": "pedra"
+      },
+      "jogadaConvidado": {
+        "stringValue": "pedra"
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "criadorNome": {
+        "stringValue": "Leandro"
+      },
+      "convidadoId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "convidadoNome": {
+        "stringValue": "ordnael"
+      }
+    },
+    "createTime": "2026-12-06T17:14:29.685552Z",
+    "updateTime": "2026-12-06T17:15:10.595373Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/u6gcItYqtDGLBnVqgsV8",
+    "fields": {
+      "convidadoNome": {
+        "stringValue": "ordnael"
+      },
+      "criadorNome": {
+        "stringValue": "Leandro"
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "convidadoId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "criadorId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "vencedor": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "jogadaCriador": {
+        "stringValue": "papel"
+      },
+      "vez": {
+        "stringValue": ""
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            },
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "criadoEm": {
+        "integerValue": "1796575995781"
+      },
+      "jogadaConvidado": {
+        "stringValue": "pedra"
+      }
+    },
+    "createTime": "2026-12-06T16:53:17.421254Z",
+    "updateTime": "2026-12-06T16:53:49.336703Z"
+  },
+  {
+    "name": "projects/projetowill-32a0f/databases/(default)/documents/partidas/uxDwOYL61wxrU2Cj6f9m",
+    "fields": {
+      "jogadaConvidado": {
+        "stringValue": "tesoura"
+      },
+      "vencedor": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      },
+      "convidadoNome": {
+        "stringValue": "Leandro"
+      },
+      "creditados": {
+        "mapValue": {
+          "fields": {
+            "wqfs3zIbm9Odv1ENEmTiNjknbc02": {
+              "booleanValue": true
+            },
+            "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": {
+              "booleanValue": true
+            }
+          }
+        }
+      },
+      "jogadaCriador": {
+        "stringValue": "papel"
+      },
+      "vez": {
+        "stringValue": ""
+      },
+      "status": {
+        "stringValue": "finalizada"
+      },
+      "criadorId": {
+        "stringValue": "wqfs3zIbm9Odv1ENEmTiNjknbc02"
+      },
+      "criadoEm": {
+        "integerValue": "1796577045245"
+      },
+      "criadorNome": {
+        "stringValue": "ordnael"
+      },
+      "convidadoId": {
+        "stringValue": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+      }
+    },
+    "createTime": "2026-12-06T17:10:46.603050Z",
+    "updateTime": "2026-12-06T17:11:30.700679Z"
+  }
+]

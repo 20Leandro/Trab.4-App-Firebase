@@ -1,0 +1,25 @@
+{
+  "release": {
+    "name": "projects/projetowill-32a0f/releases/cloud.firestore",
+    "rulesetName": "projects/projetowill-32a0f/rulesets/510ef9a3-fdd5-486b-b941-2c1076a4a3c5",
+    "createTime": "2026-11-25T23:12:29.931244Z",
+    "updateTime": "2026-12-06T17:03:28.427911Z"
+  },
+  "ruleset": {
+    "name": "projects/projetowill-32a0f/rulesets/510ef9a3-fdd5-486b-b941-2c1076a4a3c5",
+    "source": {
+      "files": [
+        {
+          "content": "rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n\n    match /jogadores/{uid} {\n      allow read: if request.auth != null;\n      allow create, update: if request.auth != null\n        && request.auth.uid == uid\n        && request.resource.data.keys().hasOnly(['nome', 'foto', 'pontos', 'vitorias', 'empates', 'derrotas'])\n        && request.resource.data.nome is string\n        && request.resource.data.nome.size() > 0\n        && request.resource.data.nome.size() <= 30\n        && (!('foto' in request.resource.data) || (request.resource.data.foto is string && request.resource.data.foto.size() <= 500))\n        && request.resource.data.pontos is int && request.resource.data.pontos >= 0\n        && request.resource.data.vitorias is int && request.resource.data.vitorias >= 0\n        && request.resource.data.empates is int && request.resource.data.empates >= 0\n        && request.resource.data.derrotas is int && request.resource.data.derrotas >= 0;\n    }\n\n\n    match /partidas/{id} {\n      allow read: if request.auth != null;\n      allow create: if request.auth != null\n        && request.resource.data.criadorId == request.auth.uid\n        && request.resource.data.status == 'aguardando';\n\n      allow update: if request.auth != null && (\n        resource.data.criadorId == request.auth.uid\n        || resource.data.convidadoId == request.auth.uid\n        || (resource.data.convidadoId == null\n            && resource.data.status == 'aguardando'\n            && request.resource.data.convidadoId == request.auth.uid));\n\n      allow delete: if request.auth != null\n        && resource.data.criadorId == request.auth.uid\n        && resource.data.status == 'aguardando';\n    }\n\n  }\n}\n",
+          "name": "firestore.rules"
+        }
+      ]
+    },
+    "createTime": "2026-12-06T17:03:26.878703Z",
+    "metadata": {
+      "services": [
+        "cloud.firestore"
+      ]
+    }
+  }
+}

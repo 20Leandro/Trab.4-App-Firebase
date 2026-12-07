@@ -1,0 +1,206 @@
+[
+  {
+    "id": "1SexQ3t3b8h9VyxAmfQm",
+    "caminho": "partidas/1SexQ3t3b8h9VyxAmfQm",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T17:04:54.413540Z",
+    "atualizado_em": "2026-12-06T17:05:31.769505Z",
+    "dados": {
+      "convidadoNome": "ordnael",
+      "criadoEm": 1796576693087,
+      "jogadaConvidado": "pedra",
+      "jogadaCriador": "tesoura",
+      "vencedor": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "criadorId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "convidadoId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "creditados": {
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true,
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true
+      },
+      "vez": "",
+      "status": "finalizada",
+      "criadorNome": "Leandro"
+    }
+  },
+  {
+    "id": "45fspx6Q2xOR8Sa22Rq8",
+    "caminho": "partidas/45fspx6Q2xOR8Sa22Rq8",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T15:40:47.602777Z",
+    "atualizado_em": "2026-12-06T16:02:43.661600Z",
+    "dados": {
+      "creditados": {},
+      "jogadaCriador": "",
+      "criadorId": "867vAVAejpSSD0OvUVxKmn66nKE3",
+      "vez": "867vAVAejpSSD0OvUVxKmn66nKE3",
+      "convidadoNome": "teste01",
+      "criadoEm": 1796571646120,
+      "jogadaConvidado": "",
+      "convidadoId": "Kdpq5fKLFEaKxFgcW7pO1Cotcy53",
+      "vencedor": "",
+      "criadorNome": "teste11",
+      "status": "jogando"
+    }
+  },
+  {
+    "id": "HEJJIDJGHMGIBuqUxtXM",
+    "caminho": "partidas/HEJJIDJGHMGIBuqUxtXM",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T16:02:07.980907Z",
+    "atualizado_em": "2026-12-06T16:02:35.859211Z",
+    "dados": {
+      "vez": "",
+      "vencedor": "XL0TJI355gXjRiq89NhyaHBoXbX2",
+      "criadorNome": "teste01",
+      "jogadaCriador": "pedra",
+      "convidadoNome": "teste00",
+      "creditados": {
+        "XL0TJI355gXjRiq89NhyaHBoXbX2": true,
+        "Kdpq5fKLFEaKxFgcW7pO1Cotcy53": true
+      },
+      "convidadoId": "XL0TJI355gXjRiq89NhyaHBoXbX2",
+      "criadoEm": 1796572926696,
+      "criadorId": "Kdpq5fKLFEaKxFgcW7pO1Cotcy53",
+      "status": "finalizada",
+      "jogadaConvidado": "papel"
+    }
+  },
+  {
+    "id": "SYg7T9Qvp2DjAFjdsO6T",
+    "caminho": "partidas/SYg7T9Qvp2DjAFjdsO6T",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T17:08:25.953607Z",
+    "atualizado_em": "2026-12-06T17:09:04.598648Z",
+    "dados": {
+      "vencedor": "empate",
+      "jogadaConvidado": "pedra",
+      "jogadaCriador": "pedra",
+      "criadorNome": "Leandro",
+      "status": "finalizada",
+      "convidadoId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "convidadoNome": "ordnael",
+      "creditados": {
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true,
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true
+      },
+      "criadorId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "criadoEm": 1796576904602,
+      "vez": ""
+    }
+  },
+  {
+    "id": "eV9hYKLMZx148BDUJ6by",
+    "caminho": "partidas/eV9hYKLMZx148BDUJ6by",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T16:58:50.155151Z",
+    "atualizado_em": "2026-12-06T16:59:29.565078Z",
+    "dados": {
+      "convidadoNome": "ordnael",
+      "criadorId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "criadorNome": "Leandro",
+      "jogadaCriador": "papel",
+      "convidadoId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "criadoEm": 1796576328744,
+      "creditados": {
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true,
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true
+      },
+      "jogadaConvidado": "pedra",
+      "vez": "",
+      "vencedor": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "status": "finalizada"
+    }
+  },
+  {
+    "id": "ku3oLDgQK1PlfLgdznC7",
+    "caminho": "partidas/ku3oLDgQK1PlfLgdznC7",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T16:48:50.587611Z",
+    "atualizado_em": "2026-12-06T16:49:35.398560Z",
+    "dados": {
+      "criadorNome": "Leandro",
+      "vencedor": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "convidadoId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "status": "finalizada",
+      "criadorId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "criadoEm": 1796575728878,
+      "jogadaConvidado": "pedra",
+      "convidadoNome": "ordnael",
+      "creditados": {
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true,
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true
+      },
+      "jogadaCriador": "tesoura",
+      "vez": ""
+    }
+  },
+  {
+    "id": "kvAtKcWvUwwdywLE1xnA",
+    "caminho": "partidas/kvAtKcWvUwwdywLE1xnA",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T17:14:29.685552Z",
+    "atualizado_em": "2026-12-06T17:15:10.595373Z",
+    "dados": {
+      "criadorId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "criadoEm": 1796577268329,
+      "creditados": {
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true,
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true
+      },
+      "vez": "",
+      "vencedor": "empate",
+      "jogadaCriador": "pedra",
+      "jogadaConvidado": "pedra",
+      "status": "finalizada",
+      "criadorNome": "Leandro",
+      "convidadoId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "convidadoNome": "ordnael"
+    }
+  },
+  {
+    "id": "u6gcItYqtDGLBnVqgsV8",
+    "caminho": "partidas/u6gcItYqtDGLBnVqgsV8",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T16:53:17.421254Z",
+    "atualizado_em": "2026-12-06T16:53:49.336703Z",
+    "dados": {
+      "convidadoNome": "ordnael",
+      "criadorNome": "Leandro",
+      "status": "finalizada",
+      "convidadoId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "criadorId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "vencedor": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "jogadaCriador": "papel",
+      "vez": "",
+      "creditados": {
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true,
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true
+      },
+      "criadoEm": 1796575995781,
+      "jogadaConvidado": "pedra"
+    }
+  },
+  {
+    "id": "uxDwOYL61wxrU2Cj6f9m",
+    "caminho": "partidas/uxDwOYL61wxrU2Cj6f9m",
+    "colecao": "partidas",
+    "criado_em": "2026-12-06T17:10:46.603050Z",
+    "atualizado_em": "2026-12-06T17:11:30.700679Z",
+    "dados": {
+      "jogadaConvidado": "tesoura",
+      "vencedor": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+      "convidadoNome": "Leandro",
+      "creditados": {
+        "wqfs3zIbm9Odv1ENEmTiNjknbc02": true,
+        "Y4bMNTuP5AaFVXS1xkwN8I6WfV03": true
+      },
+      "jogadaCriador": "papel",
+      "vez": "",
+      "status": "finalizada",
+      "criadorId": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+      "criadoEm": 1796577045245,
+      "criadorNome": "ordnael",
+      "convidadoId": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03"
+    }
+  }
+]

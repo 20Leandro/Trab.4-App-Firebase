@@ -1,0 +1,206 @@
+[
+  {
+    "id": "4qcXG3iCgoQxX243b7TFucML8x72",
+    "caminho": "jogadores/4qcXG3iCgoQxX243b7TFucML8x72",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T17:04:52.218020Z",
+    "atualizado_em": "2026-12-06T17:05:10.634414Z",
+    "dados": {
+      "foto": "",
+      "vitorias": 1,
+      "pontos": 1,
+      "derrotas": 1,
+      "empates": 2,
+      "nome": "Felipe"
+    }
+  },
+  {
+    "id": "867vAVAejpSSD0OvUVxKmn66nKE3",
+    "caminho": "jogadores/867vAVAejpSSD0OvUVxKmn66nKE3",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-01T23:26:45.715047Z",
+    "atualizado_em": "2026-12-01T23:26:45.715047Z",
+    "dados": {
+      "nome": "teste11",
+      "vitorias": 0,
+      "empates": 0,
+      "pontos": 0,
+      "derrotas": 0,
+      "foto": "https://i.pinimg.com/736x/74/d1/bf/74d1bf1dc15b57993779d1eea641d71a.jpg"
+    }
+  },
+  {
+    "id": "CR6uLHlPCMSJOeXiFfBVpI9HU8g1",
+    "caminho": "jogadores/CR6uLHlPCMSJOeXiFfBVpI9HU8g1",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-01T16:06:03.620416Z",
+    "atualizado_em": "2026-12-01T16:06:06.505833Z",
+    "dados": {
+      "vitorias": 2,
+      "empates": 1,
+      "nome": "teste3",
+      "pontos": 7,
+      "derrotas": 0
+    }
+  },
+  {
+    "id": "Kdpq5fKLFEaKxFgcW7pO1Cotcy53",
+    "caminho": "jogadores/Kdpq5fKLFEaKxFgcW7pO1Cotcy53",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T16:01:42.327548Z",
+    "atualizado_em": "2026-12-06T16:02:35.859211Z",
+    "dados": {
+      "nome": "teste01",
+      "pontos": 0,
+      "derrotas": 1,
+      "empates": 0,
+      "vitorias": 0,
+      "foto": "https://prod-images.merino.prod.webservices.mozgcp.net/wikimedia_potd/2026-12-06/thumbnail.jpeg"
+    }
+  },
+  {
+    "id": "PvpvhKcVZXfsJu2UAuq6CbfduOk1",
+    "caminho": "jogadores/PvpvhKcVZXfsJu2UAuq6CbfduOk1",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T17:29:09.090794Z",
+    "atualizado_em": "2026-12-06T17:30:07.142288Z",
+    "dados": {
+      "pontos": 1,
+      "nome": "Felipe Teste",
+      "derrotas": 2,
+      "empates": 2,
+      "vitorias": 1,
+      "foto": ""
+    }
+  },
+  {
+    "id": "UoNmDjmNpxX5LwHeteEGtAJh9yV2",
+    "caminho": "jogadores/UoNmDjmNpxX5LwHeteEGtAJh9yV2",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-01T16:06:28.824601Z",
+    "atualizado_em": "2026-12-01T16:06:39.668004Z",
+    "dados": {
+      "vitorias": 0,
+      "nome": "teste4",
+      "empates": 1,
+      "derrotas": 2,
+      "pontos": 1
+    }
+  },
+  {
+    "id": "VTab1InwMcOHaAjur5lbTOwJHwy1",
+    "caminho": "jogadores/VTab1InwMcOHaAjur5lbTOwJHwy1",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T17:14:36.143506Z",
+    "atualizado_em": "2026-12-06T17:16:06.684382Z",
+    "dados": {
+      "nome": "Felipe",
+      "derrotas": 1,
+      "pontos": 1,
+      "vitorias": 1,
+      "empates": 2,
+      "foto": ""
+    }
+  },
+  {
+    "id": "XL0TJI355gXjRiq89NhyaHBoXbX2",
+    "caminho": "jogadores/XL0TJI355gXjRiq89NhyaHBoXbX2",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T15:59:52.844947Z",
+    "atualizado_em": "2026-12-06T16:03:18.150386Z",
+    "dados": {
+      "empates": 20,
+      "nome": "teste00",
+      "vitorias": 20,
+      "foto": "https://ciclovivo.com.br/wp-content/uploads/2022/03/foto-mundo-natural-ciclo-1024x683.jpg",
+      "derrotas": 24,
+      "pontos": 20
+    }
+  },
+  {
+    "id": "Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+    "caminho": "jogadores/Y4bMNTuP5AaFVXS1xkwN8I6WfV03",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T16:53:49.251208Z",
+    "atualizado_em": "2026-12-06T17:15:09.791370Z",
+    "dados": {
+      "vitorias": 27,
+      "empates": 23,
+      "pontos": 27,
+      "nome": "Leandro",
+      "derrotas": 20
+    }
+  },
+  {
+    "id": "ZPV77rSOpYeGc82KGWsTlcvrE7Q2",
+    "caminho": "jogadores/ZPV77rSOpYeGc82KGWsTlcvrE7Q2",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T17:25:20.554915Z",
+    "atualizado_em": "2026-12-06T17:27:19.844442Z",
+    "dados": {
+      "vitorias": 2,
+      "empates": 0,
+      "nome": "Felipe",
+      "pontos": 2,
+      "foto": "",
+      "derrotas": 2
+    }
+  },
+  {
+    "id": "hk7JJMq1DhTF9bWZpeqHV2rQdnt2",
+    "caminho": "jogadores/hk7JJMq1DhTF9bWZpeqHV2rQdnt2",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-01T23:15:11.343398Z",
+    "atualizado_em": "2026-12-01T23:15:32.036831Z",
+    "dados": {
+      "vitorias": 5,
+      "pontos": 27,
+      "empates": 12,
+      "derrotas": 9,
+      "nome": "TesteMMM1"
+    }
+  },
+  {
+    "id": "pURXZmprTwXOmw2alX7qi5t54I52",
+    "caminho": "jogadores/pURXZmprTwXOmw2alX7qi5t54I52",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-01T22:20:23.269721Z",
+    "atualizado_em": "2026-12-01T22:42:20.835625Z",
+    "dados": {
+      "nome": "teste6",
+      "derrotas": 20,
+      "vitorias": 34,
+      "empates": 29,
+      "pontos": 131
+    }
+  },
+  {
+    "id": "vcCIX6YHsgbEjmp577Iinh7Nc1C3",
+    "caminho": "jogadores/vcCIX6YHsgbEjmp577Iinh7Nc1C3",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-01T16:04:33.798605Z",
+    "atualizado_em": "2026-12-01T22:23:24.435122Z",
+    "dados": {
+      "derrotas": 5,
+      "pontos": 31,
+      "vitorias": 7,
+      "nome": "teste",
+      "empates": 10
+    }
+  },
+  {
+    "id": "wqfs3zIbm9Odv1ENEmTiNjknbc02",
+    "caminho": "jogadores/wqfs3zIbm9Odv1ENEmTiNjknbc02",
+    "colecao": "jogadores",
+    "criado_em": "2026-12-06T16:43:18.970575Z",
+    "atualizado_em": "2026-12-06T17:15:10.595373Z",
+    "dados": {
+      "foto": "https://www.burgobraseletros.com.br/upload/produto/imagem/b_geladeira-electrolux-multidoor-frost-free-inverter-617l-expert-wi-fi-im9cs-inox-220v-6867-1.jpg",
+      "derrotas": 49,
+      "empates": 36,
+      "pontos": 34,
+      "nome": "ordnael",
+      "vitorias": 34
+    }
+  }
+]
